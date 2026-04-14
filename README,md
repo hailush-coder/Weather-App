@@ -1,0 +1,63 @@
+# 🌦️ Weather Dashboard
+
+A simple weather app that fetches real-time data for any city using the OpenWeatherMap API.
+
+---
+
+## 🚀 Features
+
+- Search weather by city name  
+- Displays temperature in Celsius (°C)  
+- Shows humidity and wind speed  
+- Dynamic weather icons based on conditions   
+- Error message for invalid city names   
+
+---
+
+## 🛠️ Built With
+
+- HTML  
+- CSS  
+- JavaScript (Vanilla)  
+- OpenWeatherMap API  
+
+---
+
+## 📂 Project Structure
+
+```
+Weather-App/
+├── index.html
+├── style.css
+├── script.js
+└── images/
+```
+
+---
+
+## ⚙️ Setup
+
+1. Get a free API key from: https://openweathermap.org/api  
+2. Open `script.js`  
+3. Replace this line with your API key:
+
+```js
+const apiKey = "8fa09bfe10029fc5fa97e748d7c43ff0";
+```
+
+4. Open `index.html` in your browser  
+
+---
+
+## 📌 Notes
+
+- Internet connection is required  
+- City name must be valid  
+- Default city loads on startup  
+
+---
+
+## 👨‍💻 Author
+
+Built by **Hailush-coder**  
+Learning step by step and building real projects 🚀
